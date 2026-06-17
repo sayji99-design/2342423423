@@ -1,0 +1,1 @@
+export type SalesRow={거래일자:string;고객명:string;제품명:string;매출액:number;지역?:string;채널?:string;담당자?:string;고객등급?:string;판매수량?:number;원가?:number;매출이익?:number;거래ID?:string;고객코드?:string;제품코드?:string;할인액?:number;단가?:number};
